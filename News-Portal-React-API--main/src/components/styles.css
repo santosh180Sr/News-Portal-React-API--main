@@ -1,0 +1,34 @@
+.container{
+width:800px;
+margin:auto;
+text-align:center;
+font-family:Arial;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th, td{
+border:1px solid #ddd;
+padding:10px;
+}
+
+th{
+background-color:#f2f2f2;
+}
+
+button{
+margin:5px;
+padding:8px 15px;
+cursor:pointer;
+}
+
+.card{
+border:1px solid #ddd;
+padding:15px;
+margin:10px;
+text-align:left;
+}
